@@ -13,7 +13,7 @@ export default function Page() {
           <div className="max-w-4xl mx-auto">
             <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-4 sm:mb-6 leading-tight">
               안녕하세요, <br className="sm:hidden" />
-              <span className="text-primary">박재홍</span>입니다
+              <span className="text-green-500">박재홍</span>입니다
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground mb-6 sm:mb-8 leading-relaxed font-medium">
               Modern, User-Centered Web Experiences
@@ -49,7 +49,7 @@ export default function Page() {
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
               <div className="space-y-4 sm:space-y-6 text-left order-2 md:order-1">
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-                  안녕하세요! 사용자 경험을 최우선으로 생각하는 웹 개발자 박재홍입니다.
+                  안녕하세요! 사용자 경험을 최우선으로 생각하는 웹 개발자 <span className="text-green-500 font-semibold">박재홍</span>입니다.
                 </p>
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                   현대적이고 직관적인 웹 인터페이스를 통해 사용자와 기술을 연결하는 것이 저의 목표입니다. 

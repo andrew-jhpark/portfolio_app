@@ -63,7 +63,7 @@ export function Header() {
           <div className="flex items-center">
             <button
               onClick={() => handleNavClick("#home")}
-              className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground hover:text-primary transition-colors"
+              className="text-lg sm:text-xl lg:text-2xl font-bold text-primary hover:text-primary/80 transition-colors"
             >
               박재홍
             </button>
