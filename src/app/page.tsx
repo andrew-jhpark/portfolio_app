@@ -294,7 +294,8 @@ export default function Page() {
                       </div>
                       <div>
                         <p className="font-medium text-foreground">이메일</p>
-                        <p className="text-muted-foreground">contact@parkjaehong.com</p>
+                        <p className="text-muted-foreground">works.jhpark@gmail.com</p>
+                        <p className="text-muted-foreground">jh.park@fatimahosp.co.kr</p>
                       </div>
                     </div>
                     <div className="flex items-center gap-4">
